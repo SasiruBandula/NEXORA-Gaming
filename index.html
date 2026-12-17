@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS GAMING | Enter The Next Level</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-gamepad"></i></span>
+        NEXUS<span>GAMING</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="games.html">Explore Games</a>
+        <a href="#categories">Categories</a>
+        <a href="#upcoming">Upcoming</a>
+        <a href="#news">Gaming News</a>
+    </div>
+
+    <div class="nav-right">
+        <button class="search-btn" id="searchToggle">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button class="explore-btn" onclick="location.href='games.html'">
+            Explore Games <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+</nav>
+
+<!-- SEARCH BOX -->
+<div class="search-box" id="searchBox">
+    <input type="text" id="gameSearch" placeholder="Search your favorite games...">
+    <button id="searchSubmit"><i class="fa-solid fa-search"></i></button>
+</div>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            <span class="live-dot"></span>
+            YOUR GAMING UNIVERSE
+        </div>
+
+        <h1>
+            ENTER THE
+            <span>NEXT LEVEL.</span>
+        </h1>
+
+        <p class="hero-description">
+            Discover legendary games, explore new worlds,
+            and stay ahead of the gaming universe.
+            Your next adventure starts here.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="games.html" class="primary-btn">
+                <i class="fa-solid fa-gamepad"></i>
+                EXPLORE GAMES
+            </a>
+
+            <a href="#categories" class="secondary-btn">
+                DISCOVER MORE
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </div>
+
+        <div class="hero-stats">
+
+            <div>
+                <h3>500<span>+</span></h3>
+                <p>GAMES TO DISCOVER</p>
+            </div>
+
+            <div>
+                <h3>20<span>+</span></h3>
+                <p>GAME CATEGORIES</p>
+            </div>
+
+            <div>
+                <h3>24/7</h3>
+                <p>GAMING UPDATES</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ORIGINAL GAMING ILLUSTRATION -->
+    <div class="hero-art">
+
+        <div class="art-circle circle-one"></div>
+        <div class="art-circle circle-two"></div>
+
+        <div class="floating-label label-one">
+            <i class="fa-solid fa-bolt"></i> POWER UP
+        </div>
+
+        <div class="controller-art">
+
+            <svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                    <linearGradient id="controllerGradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#A855F7"/>
+                        <stop offset="100%" stop-color="#00D4FF"/>
+                    </linearGradient>
+
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="8" result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <!-- Controller body -->
+                <path d="M105 110
+                Q80 105 70 145
+                L35 255
+                Q20 305 65 310
+                Q95 315 125 270
+                L160 230
+                L340 230
+                L375 270
+                Q405 315 435 310
+                Q480 305 465 255
+                L430 145
+                Q420 105 395 110
+                L105 110Z"
+                fill="#171329"
+                stroke="url(#controllerGradient)"
+                stroke-width="7"
+                filter="url(#glow)"/>
+
+                <!-- D-pad -->
+                <rect x="115" y="155" width="24" height="75" rx="5" fill="#A855F7"/>
+                <rect x="90" y="180" width="75" height="24" rx="5" fill="#A855F7"/>
+
+                <!-- Buttons -->
+                <circle cx="350" cy="165" r="16" fill="#00D4FF"/>
+                <circle cx="390" cy="195" r="16" fill="#A855F7"/>
+                <circle cx="310" cy="195" r="16" fill="#39FF14"/>
+                <circle cx="350" cy="225" r="16" fill="#F472B6"/>
+
+                <!-- Center details -->
+                <rect x="205" y="165" width="90" height="12" rx="6" fill="#777"/>
+                <circle cx="225" cy="205" r="10" fill="#00D4FF"/>
+                <circle cx="275" cy="205" r="10" fill="#A855F7"/>
+
+            </svg>
+
+        </div>
+
+        <div class="floating-label label-two">
+            <i class="fa-solid fa-fire"></i> GAME ON
+        </div>
+
+        <div class="art-decoration decoration-one">N</div>
+        <div class="art-decoration decoration-two">X</div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED GAMES -->
+<section class="section featured-section" id="featured">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-label">HANDPICKED FOR GAMERS</span>
+            <h2>FEATURED <span>GAMES</span></h2>
+        </div>
+
+        <a href="games.html" class="view-all">
+            View All Games <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <div class="game-grid">
+
+        <div class="game-card" data-game="Cyberpunk 2077">
+
+            <div class="game-image cyberpunk">
+                <span class="game-badge">FEATURED</span>
+                <span class="game-symbol"><i class="fa-solid fa-city"></i></span>
+            </div>
+
+            <div class="game-info">
+                <span class="game-category">ACTION RPG</span>
+                <h3>Cyberpunk 2077</h3>
+
+                <div class="game-bottom">
+                    <span><i class="fa-solid fa-star"></i> 9.2</span>
+                    <a href="game-details.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="game-card" data-game="Forza Horizon 5">
+
+            <div class="game-image forza">
+                <span class="game-symbol"><i class="fa-solid fa-car-side"></i></span>
+            </div>
+
+            <div class="game-info">
+                <span class="game-category">RACING</span>
+                <h3>Forza Horizon 5</h3>
+
+                <div class="game-bottom">
+                    <span><i class="fa-solid fa-star"></i> 9.5</span>
+                    <a href="game-details.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="game-card" data-game="God of War">
+
+            <div class="game-image god">
+                <span class="game-symbol"><i class="fa-solid fa-shield-halved"></i></span>
+            </div>
+
+            <div class="game-info">
+                <span class="game-category">ADVENTURE</span>
+                <h3>God of War</h3>
+
+                <div class="game-bottom">
+                    <span><i class="fa-solid fa-star"></i> 9.6</span>
+                    <a href="game-details.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="game-card" data-game="Minecraft">
+
+            <div class="game-image minecraft">
+                <span class="game-symbol"><i class="fa-solid fa-cube"></i></span>
+            </div>
+
+            <div class="game-info">
+                <span class="game-category">SANDBOX</span>
+                <h3>Minecraft</h3>
+
+                <div class="game-bottom">
+                    <span><i class="fa-solid fa-star"></i> 9.0</span>
+                    <a href="game-details.html">Explore <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CATEGORIES -->
+<section class="section categories-section" id="categories">
+
+    <div class="section-heading center-heading">
+
+        <span class="section-label">FIND YOUR PLAYSTYLE</span>
+        <h2>EXPLORE <span>GENRES</span></h2>
+
+        <p>Different worlds. Different challenges. One gaming universe.</p>
+
+    </div>
+
+    <div class="category-grid">
+
+        <a href="games.html?category=action" class="category-card">
+            <i class="fa-solid fa-crosshairs"></i>
+            <h3>Action</h3>
+            <span>Explore Games <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="games.html?category=racing" class="category-card">
+            <i class="fa-solid fa-car"></i>
+            <h3>Racing</h3>
+            <span>Explore Games <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="games.html?category=adventure" class="category-card">
+            <i class="fa-solid fa-dragon"></i>
+            <h3>Adventure</h3>
+            <span>Explore Games <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="games.html?category=sports" class="category-card">
+            <i class="fa-solid fa-futbol"></i>
+            <h3>Sports</h3>
+            <span>Explore Games <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="games.html?category=strategy" class="category-card">
+            <i class="fa-solid fa-chess"></i>
+            <h3>Strategy</h3>
+            <span>Explore Games <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <a href="games.html?category=sandbox" class="category-card">
+            <i class="fa-solid fa-cubes"></i>
+            <h3>Sandbox</h3>
+            <span>Explore Games <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- TRENDING SECTION -->
+<section class="trending-section">
+
+    <div class="trending-content">
+
+        <span class="section-label">THE GAMING SPOTLIGHT</span>
+
+        <h2>
+            WHAT'S<br>
+            <span>TRENDING?</span>
+        </h2>
+
+        <p>
+            Discover the games everyone is talking about.
+            Explore new adventures and find your next
+            favourite gaming experience.
+        </p>
+
+        <a href="top-games.html" class="primary-btn">
+            DISCOVER TOP GAMES
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <div class="trending-art">
+        <div class="trending-orbit"></div>
+        <i class="fa-solid fa-rocket rocket-icon"></i>
+        <div class="trend-text">LEVEL UP<br>YOUR GAME</div>
+        <span class="trend-star star-one">✦</span>
+        <span class="trend-star star-two">✧</span>
+        <span class="trend-star star-three">✦</span>
+    </div>
+
+</section>
+
+
+<!-- UPCOMING GAMES -->
+<section class="section upcoming-section" id="upcoming">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-label">COMING TO YOUR WORLD</span>
+            <h2>UPCOMING <span>RELEASES</span></h2>
+        </div>
+
+        <a href="upcoming.html" class="view-all">
+            View All <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <div class="upcoming-grid">
+
+        <div class="upcoming-card">
+            <div class="upcoming-icon icon-purple">
+                <i class="fa-solid fa-robot"></i>
+            </div>
+            <div>
+                <span>EXPECTED RELEASE</span>
+                <h3>Upcoming Adventure</h3>
+                <p>Explore a new world of possibilities.</p>
+            </div>
+            <span class="coming-tag">COMING SOON</span>
+        </div>
+
+        <div class="upcoming-card">
+            <div class="upcoming-icon icon-blue">
+                <i class="fa-solid fa-space-shuttle"></i>
+            </div>
+            <div>
+                <span>EXPECTED RELEASE</span>
+                <h3>Space Odyssey</h3>
+                <p>Prepare for an intergalactic journey.</p>
+            </div>
+            <span class="coming-tag">COMING SOON</span>
+        </div>
+
+        <div class="upcoming-card">
+            <div class="upcoming-icon icon-green">
+                <i class="fa-solid fa-dragon"></i>
+            </div>
+            <div>
+                <span>EXPECTED RELEASE</span>
+                <h3>Dragon Realm</h3>
+                <p>A fantasy adventure awaits you.</p>
+            </div>
+            <span class="coming-tag">COMING SOON</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NEWS SECTION -->
+<section class="section news-section" id="news">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-label">STAY IN THE GAME</span>
+            <h2>LATEST <span>GAMING NEWS</span></h2>
+        </div>
+
+        <a href="news.html" class="view-all">
+            All News <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <div class="news-grid">
+
+        <article class="news-card">
+            <div class="news-image news-one">
+                <i class="fa-solid fa-gamepad"></i>
+            </div>
+
+            <div class="news-info">
+                <span>GAMING WORLD • 5 MIN READ</span>
+                <h3>The Future of Next Generation Gaming</h3>
+                <p>Discover how modern gaming technology is changing the way we play.</p>
+                <a href="news.html">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-image news-two">
+                <i class="fa-solid fa-trophy"></i>
+            </div>
+
+            <div class="news-info">
+                <span>ESPORTS • 4 MIN READ</span>
+                <h3>The Competitive Gaming Universe</h3>
+                <p>Explore the exciting world of competitive gaming and esports.</p>
+                <a href="news.html">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <div class="news-image news-three">
+                <i class="fa-solid fa-vr-cardboard"></i>
+            </div>
+
+            <div class="news-info">
+                <span>TECHNOLOGY • 6 MIN READ</span>
+                <h3>Virtual Reality and Gaming Experiences</h3>
+                <p>Step into immersive virtual worlds and new gaming experiences.</p>
+                <a href="news.html">READ MORE <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-gamepad"></i></span>
+                NEXUS<span>GAMING</span>
+            </a>
+
+            <p>
+                Explore new worlds, discover legendary games,
+                and experience the next level of gaming.
+            </p>
+
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h3>EXPLORE</h3>
+            <a href="games.html">All Games</a>
+            <a href="top-games.html">Top Games</a>
+            <a href="upcoming.html">Upcoming Games</a>
+            <a href="news.html">Gaming News</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>DISCOVER</h3>
+            <a href="#categories">Categories</a>
+            <a href="#featured">Featured Games</a>
+            <a href="#news">Latest Updates</a>
+            <a href="about.html">About Us</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 NEXUS GAMING. All Rights Reserved.</p>
+        <p>DESIGNED FOR GAMERS <span>♥</span></p>
+    </div>
+
+</footer>
+
+<script src="apps.js"></script>
+
+</body>
+</html>
