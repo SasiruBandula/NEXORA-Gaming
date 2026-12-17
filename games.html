@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Games | NEXUS GAMING</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="games.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-gamepad"></i></span>
+        NEXUS<span>GAMING</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="games.html" class="active">Explore Games</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="upcoming.html">Upcoming</a>
+        <a href="news.html">Gaming News</a>
+
+    </div>
+
+    <div class="nav-right">
+
+        <button class="search-btn" id="searchToggle">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <a href="#gameLibrary" class="explore-btn">
+            Discover Games <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</nav>
+
+
+<!-- SEARCH BOX -->
+
+<div class="search-box" id="searchBox">
+
+    <input type="text" id="gameSearch" placeholder="Search games...">
+
+    <button id="searchSubmit">
+        <i class="fa-solid fa-search"></i>
+    </button>
+
+</div>
+
+
+<!-- PAGE HERO -->
+
+<section class="games-hero">
+
+    <div class="games-hero-content">
+
+        <span class="hero-tag">
+            <i class="fa-solid fa-gamepad"></i>
+            THE ULTIMATE GAME LIBRARY
+        </span>
+
+        <h1>
+            DISCOVER YOUR
+            <span>NEXT ADVENTURE.</span>
+        </h1>
+
+        <p>
+            From legendary adventures to intense racing battles.
+            Explore different worlds and find games that match
+            your gaming style.
+        </p>
+
+        <a href="#gameLibrary" class="primary-btn">
+            EXPLORE LIBRARY
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </div>
+
+    <div class="hero-decoration">
+
+        <div class="hero-ring ring-one"></div>
+        <div class="hero-ring ring-two"></div>
+
+        <i class="fa-solid fa-gamepad hero-gamepad"></i>
+
+        <span class="hero-floating-text">PLAY DIFFERENT.</span>
+
+    </div>
+
+</section>
+
+
+<!-- GAME STATISTICS -->
+
+<section class="game-statistics">
+
+    <div class="stat-item">
+
+        <i class="fa-solid fa-gamepad"></i>
+
+        <div>
+            <h3>12+</h3>
+            <p>FEATURED GAMES</p>
+        </div>
+
+    </div>
+
+    <div class="stat-item">
+
+        <i class="fa-solid fa-layer-group"></i>
+
+        <div>
+            <h3>07</h3>
+            <p>GAME GENRES</p>
+        </div>
+
+    </div>
+
+    <div class="stat-item">
+
+        <i class="fa-solid fa-star"></i>
+
+        <div>
+            <h3>TOP</h3>
+            <p>RATED GAMES</p>
+        </div>
+
+    </div>
+
+    <div class="stat-item">
+
+        <i class="fa-solid fa-globe"></i>
+
+        <div>
+            <h3>ALL</h3>
+            <p>GAMING WORLDS</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GAME LIBRARY -->
+
+<section class="game-library section" id="gameLibrary">
+
+    <div class="library-heading">
+
+        <div>
+
+            <span class="section-label">FIND YOUR NEXT GAME</span>
+
+            <h2>EXPLORE THE <span>LIBRARY</span></h2>
+
+            <p>Choose your genre. Discover your next experience.</p>
+
+        </div>
+
+        <div class="game-count">
+            <span id="gameCount">12</span> GAMES FOUND
+        </div>
+
+    </div>
+
+
+    <!-- FILTER SECTION -->
+
+    <div class="filter-container">
+
+        <div class="filter-left">
+
+            <button class="filter-btn active" data-category="all">
+                ALL GAMES
+            </button>
+
+            <button class="filter-btn" data-category="action">
+                ACTION
+            </button>
+
+            <button class="filter-btn" data-category="racing">
+                RACING
+            </button>
+
+            <button class="filter-btn" data-category="adventure">
+                ADVENTURE
+            </button>
+
+            <button class="filter-btn" data-category="sports">
+                SPORTS
+            </button>
+
+            <button class="filter-btn" data-category="rpg">
+                RPG
+            </button>
+
+            <button class="filter-btn" data-category="sandbox">
+                SANDBOX
+            </button>
+
+        </div>
+
+        <div class="sort-container">
+
+            <i class="fa-solid fa-arrow-down-wide-short"></i>
+
+            <select id="sortGames">
+
+                <option value="default">Sort By</option>
+                <option value="rating">Highest Rated</option>
+                <option value="name">Name A-Z</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <!-- SEARCH -->
+
+    <div class="library-search">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="librarySearch"
+            placeholder="Search your favorite games..."
+        >
+
+        <span>CTRL + K</span>
+
+    </div>
+
+
+    <!-- GAMES GRID -->
+
+    <div class="games-grid" id="gamesGrid">
+
+
+        <!-- GAME 1 -->
+
+        <div class="library-card"
+             data-category="action"
+             data-name="Grand Theft Auto V"
+             data-rating="9.5">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700"
+                     alt="Grand Theft Auto V">
+
+                <span class="card-badge">POPULAR</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.5
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">ACTION / OPEN WORLD</span>
+
+                <h3>Grand Theft Auto V</h3>
+
+                <p>
+                    Experience an enormous open world filled with
+                    action, missions and adventure.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=gta-v" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 2 -->
+
+        <div class="library-card"
+             data-category="adventure"
+             data-name="Red Dead Redemption 2"
+             data-rating="9.8">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=700"
+                     alt="Red Dead Redemption 2">
+
+                <span class="card-badge purple-badge">EDITOR'S PICK</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.8
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">ADVENTURE / OPEN WORLD</span>
+
+                <h3>Red Dead Redemption 2</h3>
+
+                <p>
+                    Explore a vast western world and experience
+                    an unforgettable adventure.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=rdr2" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 3 -->
+
+        <div class="library-card"
+             data-category="racing"
+             data-name="Forza Horizon 5"
+             data-rating="9.4">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700"
+                     alt="Forza Horizon 5">
+
+                <span class="card-badge green-badge">RACING</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.4
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">RACING / SIMULATION</span>
+
+                <h3>Forza Horizon 5</h3>
+
+                <p>
+                    Drive incredible cars across beautiful
+                    landscapes and exciting racing events.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=forza-horizon-5" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 4 -->
+
+        <div class="library-card"
+             data-category="action"
+             data-name="Call of Duty"
+             data-rating="9.1">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700"
+                     alt="Call of Duty">
+
+                <span class="card-badge">ACTION</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.1
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">ACTION / SHOOTER</span>
+
+                <h3>Call of Duty</h3>
+
+                <p>
+                    Enter intense competitive battles and
+                    experience thrilling multiplayer action.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=call-of-duty" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 5 -->
+
+        <div class="library-card"
+             data-category="adventure"
+             data-name="God of War"
+             data-rating="9.7">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=700"
+                     alt="God of War">
+
+                <span class="card-badge purple-badge">TOP RATED</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.7
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">ACTION / ADVENTURE</span>
+
+                <h3>God of War</h3>
+
+                <p>
+                    Experience an epic journey through a
+                    mysterious world of gods and legends.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                </div>
+
+                <a href="game-details.html?game=god-of-war" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 6 -->
+
+        <div class="library-card"
+             data-category="sandbox"
+             data-name="Minecraft"
+             data-rating="9.0">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1627856013091-fed6e4e30025?w=700"
+                     alt="Minecraft">
+
+                <span class="card-badge green-badge">CREATIVE</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.0
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">SANDBOX / SURVIVAL</span>
+
+                <h3>Minecraft</h3>
+
+                <p>
+                    Build amazing worlds, explore environments
+                    and create your own adventures.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                </div>
+
+                <a href="game-details.html?game=minecraft" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 7 -->
+
+        <div class="library-card"
+             data-category="rpg"
+             data-name="Cyberpunk 2077"
+             data-rating="9.2">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700&sat=-40"
+                     alt="Cyberpunk 2077">
+
+                <span class="card-badge">SCI-FI</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.2
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">RPG / SCI-FI</span>
+
+                <h3>Cyberpunk 2077</h3>
+
+                <p>
+                    Explore a futuristic city filled with
+                    technology, stories and adventure.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=cyberpunk-2077" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 8 -->
+
+        <div class="library-card"
+             data-category="sports"
+             data-name="EA Sports FC 25"
+             data-rating="8.8">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=700"
+                     alt="EA Sports FC">
+
+                <span class="card-badge green-badge">SPORTS</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 8.8
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">SPORTS / FOOTBALL</span>
+
+                <h3>EA Sports FC 25</h3>
+
+                <p>
+                    Experience exciting football matches and
+                    competitive sports gameplay.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=fc25" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 9 -->
+
+        <div class="library-card"
+             data-category="action"
+             data-name="Valorant"
+             data-rating="9.0">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=700&sat=-30"
+                     alt="Valorant">
+
+                <span class="card-badge">COMPETITIVE</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.0
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">TACTICAL / SHOOTER</span>
+
+                <h3>Valorant</h3>
+
+                <p>
+                    Test your skills in competitive tactical
+                    battles and team-based gameplay.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                </div>
+
+                <a href="game-details.html?game=valorant" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 10 -->
+
+        <div class="library-card"
+             data-category="racing"
+             data-name="Need for Speed Heat"
+             data-rating="8.7">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700"
+                     alt="Need for Speed Heat">
+
+                <span class="card-badge green-badge">RACING</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 8.7
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">RACING / STREET</span>
+
+                <h3>Need for Speed Heat</h3>
+
+                <p>
+                    Race through exciting streets and
+                    experience high-speed driving.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=nfs-heat" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 11 -->
+
+        <div class="library-card"
+             data-category="adventure"
+             data-name="Hogwarts Legacy"
+             data-rating="9.1">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=700&sat=-25"
+                     alt="Hogwarts Legacy">
+
+                <span class="card-badge purple-badge">FANTASY</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.1
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">RPG / ADVENTURE</span>
+
+                <h3>Hogwarts Legacy</h3>
+
+                <p>
+                    Discover a magical world filled with
+                    mysteries, spells and adventures.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=hogwarts-legacy" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- GAME 12 -->
+
+        <div class="library-card"
+             data-category="action"
+             data-name="Elden Ring"
+             data-rating="9.8">
+
+            <div class="card-image">
+
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=700"
+                     alt="Elden Ring">
+
+                <span class="card-badge purple-badge">MASTERPIECE</span>
+
+                <span class="image-rating">
+                    <i class="fa-solid fa-star"></i> 9.8
+                </span>
+
+            </div>
+
+            <div class="library-card-content">
+
+                <span class="game-type">ACTION / RPG</span>
+
+                <h3>Elden Ring</h3>
+
+                <p>
+                    Enter a challenging fantasy world filled
+                    with powerful enemies and exploration.
+                </p>
+
+                <div class="card-platforms">
+                    <i class="fa-brands fa-windows"></i>
+                    <i class="fa-brands fa-playstation"></i>
+                    <i class="fa-brands fa-xbox"></i>
+                </div>
+
+                <a href="game-details.html?game=elden-ring" class="details-btn">
+                    VIEW DETAILS
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- NO RESULTS -->
+
+    <div class="no-results" id="noResults">
+
+        <i class="fa-solid fa-ghost"></i>
+
+        <h3>NO GAMES FOUND</h3>
+
+        <p>Try another game name or category.</p>
+
+        <button id="resetFilters">RESET FILTERS</button>
+
+    </div>
+
+
+    <!-- LOAD MORE -->
+
+    <div class="load-more-container">
+
+        <button class="load-more-btn" id="loadMore">
+
+            LOAD MORE GAMES
+
+            <i class="fa-solid fa-arrow-down"></i>
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- GAMING QUOTE -->
+
+<section class="gaming-quote">
+
+    <div class="quote-icon">
+        <i class="fa-solid fa-quote-left"></i>
+    </div>
+
+    <h2>
+        EVERY GAME IS A
+        <span>NEW UNIVERSE.</span>
+    </h2>
+
+    <p>
+        Find your world. Choose your adventure. Play your way.
+    </p>
+
+    <a href="index.html" class="primary-btn">
+        BACK TO HOME
+        <i class="fa-solid fa-house"></i>
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-gamepad"></i>
+                </span>
+
+                NEXUS<span>GAMING</span>
+            </a>
+
+            <p>
+                Explore new worlds, discover legendary games,
+                and experience the next level of gaming.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-discord"></i></a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>EXPLORE</h3>
+
+            <a href="index.html">Home</a>
+            <a href="games.html">All Games</a>
+            <a href="upcoming.html">Upcoming Games</a>
+            <a href="news.html">Gaming News</a>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>DISCOVER</h3>
+
+            <a href="index.html#categories">Categories</a>
+            <a href="top-games.html">Top Games</a>
+            <a href="about.html">About Us</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 NEXUS GAMING. All Rights Reserved.</p>
+
+        <p>DESIGNED FOR GAMERS <span>♥</span></p>
+
+    </div>
+
+</footer>
+
+
+<script src="apps.js"></script>
+<script src="games.js"></script>
+
+</body>
+</html>
