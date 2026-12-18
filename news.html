@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gaming News | NEXUS GAMING</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- News CSS -->
+    <link rel="stylesheet" href="news.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="news-header">
+
+        <nav class="news-navbar">
+
+            <a href="index.html" class="news-logo">
+                <span>NEXUS</span>
+                <span class="logo-highlight">GAMING</span>
+            </a>
+
+            <ul class="news-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="upcoming.html">Upcoming</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+            </ul>
+
+            <a href="games.html" class="news-nav-btn">
+                Explore Games <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <button class="news-menu-btn" id="newsMenuBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- NEWS HERO -->
+    <section class="news-hero">
+
+        <div class="news-hero-content">
+
+            <span class="news-label">
+                <i class="fa-solid fa-bolt"></i>
+                THE LATEST IN GAMING
+            </span>
+
+            <h1>
+                GAMING <span>NEWS</span>
+            </h1>
+
+            <p>
+                Stay updated with the latest gaming announcements,
+                industry updates, game releases and exciting developments.
+            </p>
+
+            <a href="#latest-news" class="news-hero-btn">
+                Explore Latest News
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+        </div>
+
+        <div class="news-hero-decoration">
+            <i class="fa-solid fa-gamepad"></i>
+        </div>
+
+    </section>
+
+
+    <!-- NEWS CATEGORIES -->
+    <section class="news-categories">
+
+        <div class="news-container">
+
+            <div class="news-section-heading">
+
+                <div>
+                    <span class="news-small-label">EXPLORE THE INDUSTRY</span>
+                    <h2>NEWS <span>CATEGORIES</span></h2>
+                </div>
+
+            </div>
+
+            <div class="news-category-grid">
+
+                <button class="news-category-card active" data-filter="all">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span>All News</span>
+                </button>
+
+                <button class="news-category-card" data-filter="releases">
+                    <i class="fa-solid fa-rocket"></i>
+                    <span>Game Releases</span>
+                </button>
+
+                <button class="news-category-card" data-filter="updates">
+                    <i class="fa-solid fa-rotate"></i>
+                    <span>Updates</span>
+                </button>
+
+                <button class="news-category-card" data-filter="esports">
+                    <i class="fa-solid fa-trophy"></i>
+                    <span>Esports</span>
+                </button>
+
+                <button class="news-category-card" data-filter="technology">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>Technology</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LATEST NEWS -->
+    <section class="latest-news-section" id="latest-news">
+
+        <div class="news-container">
+
+            <div class="news-section-heading">
+
+                <div>
+                    <span class="news-small-label">WHAT'S HAPPENING</span>
+                    <h2>LATEST <span>NEWS</span></h2>
+                </div>
+
+                <span class="news-live-label">
+                    <span></span> GAMING UPDATES
+                </span>
+
+            </div>
+
+
+            <!-- FEATURED NEWS -->
+            <div class="featured-news-card" data-category="releases">
+
+                <div class="featured-news-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1400&q=85"
+                        alt="Gaming event">
+                    <span class="featured-badge">FEATURED STORY</span>
+                </div>
+
+                <div class="featured-news-content">
+
+                    <span class="news-tag">GAME RELEASES</span>
+
+                    <h3>
+                        The Future of Gaming:
+                        What's Coming Next?
+                    </h3>
+
+                    <p>
+                        Explore upcoming gaming experiences, new technologies
+                        and exciting developments shaping the future of the
+                        gaming industry.
+                    </p>
+
+                    <div class="news-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Gaming Spotlight</span>
+                        <span><i class="fa-regular fa-clock"></i> 5 min read</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NEWS GRID -->
+            <div class="news-grid" id="newsGrid">
+
+
+                <!-- NEWS 1 -->
+                <article class="news-card" data-category="updates">
+
+                    <div class="news-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=85"
+                            alt="Gaming setup">
+
+                        <span class="news-tag">UPDATES</span>
+                    </div>
+
+                    <div class="news-card-content">
+
+                        <div class="news-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Gaming Updates
+                        </div>
+
+                        <h3>Gaming Technology Continues to Evolve</h3>
+
+                        <p>
+                            Discover how modern gaming hardware and software
+                            are changing the gaming experience.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NEWS 2 -->
+                <article class="news-card" data-category="esports">
+
+                    <div class="news-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=900&q=85"
+                            alt="Esports competition">
+
+                        <span class="news-tag">SPORTS</span>
+                    </div>
+
+                    <div class="news-card-content">
+
+                        <div class="news-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Esports News
+                        </div>
+
+                        <h3>The Competitive Gaming Scene</h3>
+
+                        <p>
+                            Competitive gaming continues to attract players
+                            and fans around the world.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NEWS 3 -->
+                <article class="news-card" data-category="technology">
+
+                    <div class="news-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=900&q=85"
+                            alt="Gaming computer">
+
+                        <span class="news-tag">TECHNOLOGY</span>
+                    </div>
+
+                    <div class="news-card-content">
+
+                        <div class="news-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Technology News
+                        </div>
+
+                        <h3>Next-Generation Gaming Hardware</h3>
+
+                        <p>
+                            Take a look at the hardware innovations that
+                            are helping create more immersive games.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NEWS 4 -->
+                <article class="news-card" data-category="releases">
+
+                    <div class="news-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=85"
+                            alt="Video game controller">
+
+                        <span class="news-tag">GAME RELEASES</span>
+                    </div>
+
+                    <div class="news-card-content">
+
+                        <div class="news-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Release News
+                        </div>
+
+                        <h3>Upcoming Games Gamers Are Waiting For</h3>
+
+                        <p>
+                            Discover some of the exciting game releases
+                            that players are looking forward to.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NEWS 5 -->
+                <article class="news-card" data-category="updates">
+
+                    <div class="news-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=900&q=85"
+                            alt="Gaming controller">
+
+                        <span class="news-tag">UPDATES</span>
+                    </div>
+
+                    <div class="news-card-content">
+
+                        <div class="news-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Gaming Updates
+                        </div>
+
+                        <h3>Why Game Updates Matter</h3>
+
+                        <p>
+                            Learn how developers improve gameplay,
+                            performance and player experiences.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NEWS 6 -->
+                <article class="news-card" data-category="esports">
+
+                    <div class="news-card-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=900&q=85"
+                            alt="Gaming tournament">
+
+                        <span class="news-tag">ESPORTS</span>
+                    </div>
+
+                    <div class="news-card-content">
+
+                        <div class="news-date">
+                            <i class="fa-regular fa-calendar"></i>
+                            Esports News
+                        </div>
+
+                        <h3>Gaming Tournaments Around the World</h3>
+
+                        <p>
+                            Explore the growing world of competitive
+                            gaming and international tournaments.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="news-empty" id="newsEmpty">
+                <i class="fa-solid fa-newspaper"></i>
+                <h3>No News Found</h3>
+                <p>Try selecting another category.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="news-newsletter">
+
+        <div class="news-container newsletter-content">
+
+            <div class="newsletter-icon">
+                <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+
+            <span class="news-small-label">STAY CONNECTED</span>
+
+            <h2>NEVER MISS A <span>GAMING UPDATE</span></h2>
+
+            <p>
+                Keep exploring the gaming world with NEXUS GAMING.
+            </p>
+
+            <a href="games.html" class="newsletter-btn">
+                Explore Our Game Library
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="news-footer">
+
+        <div class="news-container">
+
+            <div class="news-footer-content">
+
+                <div class="news-footer-brand">
+
+                    <a href="index.html" class="news-logo">
+                        <span>NEXUS</span>
+                        <span class="logo-highlight">GAMING</span>
+                    </a>
+
+                    <p>
+                        Your destination for gaming discoveries,
+                        gaming news and entertainment.
+                    </p>
+
+                </div>
+
+
+                <div class="news-footer-links">
+
+                    <h4>QUICK LINKS</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="games.html">Games</a>
+                    <a href="upcoming.html">Upcoming Games</a>
+                    <a href="news.html">Gaming News</a>
+
+                </div>
+
+
+                <div class="news-footer-links">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="games.html">Game Library</a>
+                    <a href="index.html#featured">Featured Games</a>
+                    <a href="index.html#about">About Us</a>
+
+                </div>
+
+
+                <div class="news-footer-social">
+
+                    <h4>FOLLOW US</h4>
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="Discord">
+                            <i class="fa-brands fa-discord"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="news-footer-bottom">
+
+                <p>
+                    © 2026 NEXUS GAMING. All Rights Reserved.
+                </p>
+
+                <p>POWERED BY GAMERS <i class="fa-solid fa-heart"></i></p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="apps.js"></script>
+    <script src="news.js"></script>
+
+</body>
+</html>
