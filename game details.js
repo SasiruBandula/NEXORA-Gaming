@@ -2,6 +2,26 @@
 // NEXUS GAMING - GAME DETAILS
 // =====================================
 
+// Game artwork helper
+function steamArtwork(appID) {
+    const base = `https://cdn.akamai.steamstatic.com/steam/apps/${appID}`;
+
+    return {
+        cover: `${base}/header.jpg`,
+        background: `${base}/library_hero.jpg`,
+        screenshots: [
+            `${base}/library_hero.jpg`,
+            `${base}/header.jpg`,
+            `${base}/capsule_616x353.jpg`
+        ]
+    };
+}
+
+
+// =====================================
+// GAME DATABASE
+// =====================================
+
 const games = {
 
     "gta-v": {
@@ -19,10 +39,6 @@ const games = {
         description:
             "Grand Theft Auto V is an open-world action adventure game set in Los Santos. Experience an exciting story, explore a massive city, complete missions and enjoy different activities throughout the game.",
 
-        cover: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900",
-
-        background: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600",
-
         features: [
             "Massive Open World",
             "Multiple Playable Characters",
@@ -30,11 +46,7 @@ const games = {
             "Online Multiplayer"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900",
-            "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-            "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900"
-        ]
+        artwork: steamArtwork(271590)
     },
 
 
@@ -53,10 +65,6 @@ const games = {
         description:
             "Red Dead Redemption 2 takes players into a detailed western world. Follow Arthur Morgan and the Van der Linde gang through an emotional story filled with exploration, action and adventure.",
 
-        cover: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=900",
-
-        background: "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1600",
-
         features: [
             "Huge Open World",
             "Detailed Storytelling",
@@ -64,11 +72,7 @@ const games = {
             "Realistic Environment"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=900",
-            "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
-            "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900"
-        ]
+        artwork: steamArtwork(1174180)
     },
 
 
@@ -87,10 +91,6 @@ const games = {
         description:
             "Forza Horizon 5 is an open-world racing game set in a beautiful environment inspired by Mexico. Drive a wide variety of vehicles, explore different landscapes and participate in exciting racing events.",
 
-        cover: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900",
-
-        background: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1600",
-
         features: [
             "Open World Racing",
             "Hundreds of Vehicles",
@@ -98,11 +98,7 @@ const games = {
             "Exciting Racing Events"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900",
-            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900",
-            "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900"
-        ]
+        artwork: steamArtwork(1551360)
     },
 
 
@@ -121,10 +117,6 @@ const games = {
         description:
             "Call of Duty is a popular first-person shooter franchise featuring action-packed campaigns and competitive multiplayer experiences. Test your skills in challenging missions and team-based battles.",
 
-        cover: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-
-        background: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600",
-
         features: [
             "First-Person Combat",
             "Competitive Multiplayer",
@@ -132,11 +124,7 @@ const games = {
             "Team-Based Gameplay"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900",
-            "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900"
-        ]
+        artwork: steamArtwork(1938090)
     },
 
 
@@ -155,10 +143,6 @@ const games = {
         description:
             "God of War follows Kratos and his son Atreus on an unforgettable journey through a world inspired by Norse mythology. Experience powerful combat, cinematic storytelling and challenging adventures.",
 
-        cover: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900",
-
-        background: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600",
-
         features: [
             "Epic Storytelling",
             "Powerful Combat",
@@ -166,11 +150,7 @@ const games = {
             "Challenging Boss Battles"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900",
-            "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900"
-        ]
+        artwork: steamArtwork(1593500)
     },
 
 
@@ -189,10 +169,6 @@ const games = {
         description:
             "Minecraft is a sandbox game where players can build structures, explore different environments, collect resources and create their own adventures. Play creatively or challenge yourself in survival mode.",
 
-        cover: "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?w=900",
-
-        background: "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?w=1600",
-
         features: [
             "Creative Building",
             "Survival Gameplay",
@@ -200,11 +176,11 @@ const games = {
             "Multiplayer Experience"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900",
-            "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900"
-        ]
+        artwork: {
+            cover: "https:https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000964/fe30a072a38e1c83abca8ad0987d40cb054da8bdb684d8b59562e07aaceb1e84",
+            background: "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000000964/fe30a072a38e1c83abca8ad0987d40cb054da8bdb684d8b59562e07aaceb1e84",
+           
+        }
     },
 
 
@@ -223,10 +199,6 @@ const games = {
         description:
             "Cyberpunk 2077 is an open-world action RPG set in Night City, a futuristic city filled with advanced technology, unique characters and exciting missions. Discover a world where every decision can shape your experience.",
 
-        cover: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900",
-
-        background: "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=1600",
-
         features: [
             "Futuristic Open World",
             "Story-Driven Gameplay",
@@ -234,11 +206,7 @@ const games = {
             "Advanced Technology"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900",
-            "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900"
-        ]
+        artwork: steamArtwork(1091500)
     },
 
 
@@ -257,10 +225,6 @@ const games = {
         description:
             "EA Sports FC 25 is a football simulation game where players can enjoy competitive matches, build teams and experience different football game modes.",
 
-        cover: "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=900",
-
-        background: "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1600",
-
         features: [
             "Football Simulation",
             "Team Management",
@@ -268,11 +232,7 @@ const games = {
             "Multiple Game Modes"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=900",
-            "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900"
-        ]
+        artwork: steamArtwork(2669320)
     },
 
 
@@ -291,10 +251,6 @@ const games = {
         description:
             "Valorant is a competitive tactical shooter where players work together in teams. Choose different agents, develop strategies and compete in exciting matches that test your aim and teamwork.",
 
-        cover: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-
-        background: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600",
-
         features: [
             "Competitive 5v5 Matches",
             "Unique Agent Abilities",
@@ -302,11 +258,15 @@ const games = {
             "Team-Based Combat"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900",
-            "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900"
-        ]
+        artwork: {
+            cover: "https://media.valorant-api.com/agents/characters/agent/agent.png",
+            background: "https://playvalorant.com/",
+            screenshots: [
+                "https://playvalorant.com/",
+                "https://playvalorant.com/",
+                "https://playvalorant.com/"
+            ]
+        }
     },
 
 
@@ -325,10 +285,6 @@ const games = {
         description:
             "Need for Speed Heat is a street racing game featuring exciting nighttime races, vehicle customization and a large open-world environment. Build your reputation and become a legendary street racer.",
 
-        cover: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900",
-
-        background: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600",
-
         features: [
             "Street Racing",
             "Vehicle Customization",
@@ -336,11 +292,7 @@ const games = {
             "Open World Driving"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900",
-            "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900",
-            "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900"
-        ]
+        artwork: steamArtwork(1222680)
     },
 
 
@@ -359,10 +311,6 @@ const games = {
         description:
             "Hogwarts Legacy is an open-world action RPG set in a magical world inspired by the Wizarding World. Explore Hogwarts, learn spells, discover secrets and experience your own magical adventure.",
 
-        cover: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900",
-
-        background: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600",
-
         features: [
             "Magical Open World",
             "Learn Powerful Spells",
@@ -370,11 +318,7 @@ const games = {
             "Character Customization"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900",
-            "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
-            "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900"
-        ]
+        artwork: steamArtwork(990080)
     },
 
 
@@ -393,10 +337,6 @@ const games = {
         description:
             "Elden Ring is a fantasy action RPG featuring a massive world full of mysterious locations, powerful enemies and challenging adventures. Explore the Lands Between and discover its secrets.",
 
-        cover: "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
-
-        background: "https://images.unsplash.com/photo-1511497584788-876760111969?w=1600",
-
         features: [
             "Massive Fantasy World",
             "Challenging Boss Battles",
@@ -404,11 +344,7 @@ const games = {
             "Exploration and Discovery"
         ],
 
-        screenshots: [
-            "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
-            "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900",
-            "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900"
-        ]
+        artwork: steamArtwork(1245620)
     }
 
 };
@@ -454,9 +390,21 @@ if (game) {
     document.getElementById("gameDescription").textContent =
         game.description;
 
-    document.getElementById("gameCover").src = game.cover;
 
-    document.getElementById("gameCover").alt = game.title;
+    // =====================================
+    // UPDATE GAME COVER
+    // =====================================
+
+    const gameCover = document.getElementById("gameCover");
+
+    gameCover.src = game.artwork.cover;
+
+    gameCover.alt = game.title;
+
+
+    // =====================================
+    // UPDATE GAME INFORMATION
+    // =====================================
 
     document.getElementById("gameDeveloper").textContent =
         game.developer;
@@ -474,7 +422,9 @@ if (game) {
         game.platforms;
 
 
+    // =====================================
     // UPDATE HERO BACKGROUND
+    // =====================================
 
     document.getElementById("gameHero").style.backgroundImage = `
         linear-gradient(
@@ -483,11 +433,13 @@ if (game) {
             rgba(8, 8, 20, 0.65),
             rgba(8, 8, 20, 0.3)
         ),
-        url("${game.background}")
+        url("${game.artwork.background}")
     `;
 
 
+    // =====================================
     // UPDATE FEATURES
+    // =====================================
 
     const featuresList = document.getElementById("gameFeatures");
 
@@ -504,13 +456,15 @@ if (game) {
     });
 
 
+    // =====================================
     // UPDATE SCREENSHOTS
+    // =====================================
 
     const screenshotsGrid = document.getElementById("screenshotsGrid");
 
     screenshotsGrid.innerHTML = "";
 
-    game.screenshots.forEach((screenshot, index) => {
+    game.artwork.screenshots.forEach((screenshot, index) => {
 
         const img = document.createElement("img");
 
@@ -518,9 +472,27 @@ if (game) {
 
         img.alt = `${game.title} screenshot ${index + 1}`;
 
+        img.loading = "lazy";
+
         screenshotsGrid.appendChild(img);
 
     });
+
+
+    // =====================================
+    // IMAGE ERROR HANDLING
+    // =====================================
+
+    document.querySelectorAll("#screenshotsGrid img, #gameCover")
+        .forEach(img => {
+
+            img.onerror = function () {
+
+                this.style.display = "none";
+
+            };
+
+        });
 
 
 } else {
