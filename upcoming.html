@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upcoming Games | NEXUS GAMING</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Upcoming CSS -->
+    <link rel="stylesheet" href="upcoming.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="upcoming-header">
+
+        <nav class="upcoming-navbar">
+
+            <a href="index.html" class="upcoming-logo">
+                <span>NEXUS</span>
+                <span class="upcoming-logo-highlight">GAMING</span>
+            </a>
+
+            <ul class="upcoming-nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="games.html">Games</a></li>
+
+                <li><a href="upcoming.html" class="active">Upcoming</a></li>
+
+                <li><a href="news.html">News</a></li>
+
+            </ul>
+
+            <a href="games.html" class="upcoming-nav-btn">
+                Explore Games
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <button class="upcoming-menu-btn" id="upcomingMenuBtn"
+                aria-label="Toggle navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="upcoming-hero">
+
+        <div class="upcoming-hero-content">
+
+            <span class="upcoming-label">
+                <i class="fa-solid fa-rocket"></i>
+                THE NEXT LEVEL IS COMING
+            </span>
+
+            <h1>
+                UPCOMING <span>GAMES</span>
+            </h1>
+
+            <p>
+                Discover exciting games on the horizon.
+                Explore upcoming adventures, save your favorites
+                and get ready for your next gaming experience.
+            </p>
+
+            <a href="#upcoming-games" class="upcoming-hero-btn">
+
+                Explore Upcoming Games
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+        </div>
+
+        <div class="upcoming-hero-icon">
+
+            <i class="fa-solid fa-gamepad"></i>
+
+        </div>
+
+    </section>
+
+
+    <!-- HIGHLIGHT SECTION -->
+    <section class="upcoming-highlight">
+
+        <div class="upcoming-container">
+
+            <div class="highlight-box">
+
+                <div class="highlight-icon">
+
+                    <i class="fa-solid fa-calendar-days"></i>
+
+                </div>
+
+                <div>
+
+                    <span class="highlight-label">
+                        WHAT'S NEXT?
+                    </span>
+
+                    <h2>
+                        YOUR NEXT <span>ADVENTURE</span> AWAITS
+                    </h2>
+
+                    <p>
+                        Keep an eye on upcoming releases and discover
+                        the games you don't want to miss.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- UPCOMING GAMES -->
+    <section class="upcoming-games-section" id="upcoming-games">
+
+        <div class="upcoming-container">
+
+            <!-- SECTION HEADING -->
+            <div class="upcoming-section-heading">
+
+                <div>
+
+                    <span class="upcoming-small-label">
+                        MARK YOUR CALENDAR
+                    </span>
+
+                    <h2>
+                        UPCOMING <span>RELEASES</span>
+                    </h2>
+
+                </div>
+
+                <div class="upcoming-count">
+
+                    <i class="fa-solid fa-gamepad"></i>
+
+                    <span id="upcomingCount">0 Games</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH AND SORT -->
+            <div class="upcoming-tools">
+
+                <div class="upcoming-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="upcomingSearch"
+                        placeholder="Search upcoming games..."
+                        autocomplete="off">
+
+                </div>
+
+                <select id="upcomingSort" class="upcoming-sort">
+
+                    <option value="default">Default Order</option>
+
+                    <option value="az">Name: A - Z</option>
+
+                    <option value="za">Name: Z - A</option>
+
+                    <option value="date">Release Date</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- CATEGORY FILTERS -->
+            <div class="upcoming-filters">
+
+                <button class="upcoming-filter active" data-filter="all">
+
+                    All Games
+
+                </button>
+
+                <button class="upcoming-filter" data-filter="action">
+
+                    Action
+
+                </button>
+
+                <button class="upcoming-filter" data-filter="adventure">
+
+                    Adventure
+
+                </button>
+
+                <button class="upcoming-filter" data-filter="rpg">
+
+                    RPG
+
+                </button>
+
+                <button class="upcoming-filter" data-filter="racing">
+
+                    Racing
+
+                </button>
+
+                <button class="upcoming-filter" data-filter="sports">
+
+                    Sports
+
+                </button>
+
+            </div>
+
+
+            <!-- GAMES GRID -->
+            <div class="upcoming-grid" id="upcomingGrid">
+
+
+                <!-- GAME 1 -->
+                <article class="upcoming-card"
+                    data-name="The Witcher 4"
+                    data-category="rpg"
+                    data-date="">
+
+                    <div class="upcoming-card-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=85"
+                            alt="Fantasy game environment">
+
+                        <span class="coming-badge">
+                            COMING SOON
+                        </span>
+
+                        <button class="wishlist-btn"
+                            aria-label="Add The Witcher 4 to wishlist"
+                            data-wishlist="the-witcher-4">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="upcoming-card-content">
+
+                        <span class="upcoming-game-category">
+                            ROLE PLAYING GAME
+                        </span>
+
+                        <h3>The Witcher 4</h3>
+
+                        <p>
+                            Enter a new chapter in the fantasy
+                            role-playing universe.
+                        </p>
+
+                        <div class="release-info">
+
+                            <span>
+                                <i class="fa-solid fa-calendar"></i>
+                                Release Date
+                            </span>
+
+                            <strong>TBA</strong>
+
+                        </div>
+
+                        <div class="countdown-display"
+                            data-countdown="">
+
+                            Release date not announced
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 2 -->
+                <article class="upcoming-card"
+                    data-name="The Elder Scrolls VI"
+                    data-category="rpg"
+                    data-date="">
+
+                    <div class="upcoming-card-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=85"
+                            alt="Fantasy gaming adventure">
+
+                        <span class="coming-badge">
+                            HIGHLY ANTICIPATED
+                        </span>
+
+                        <button class="wishlist-btn"
+                            aria-label="Add The Elder Scrolls VI to wishlist"
+                            data-wishlist="elder-scrolls-6">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="upcoming-card-content">
+
+                        <span class="upcoming-game-category">
+                            ROLE PLAYING GAME
+                        </span>
+
+                        <h3>The Elder Scrolls VI</h3>
+
+                        <p>
+                            Prepare to explore another epic fantasy
+                            world filled with adventure.
+                        </p>
+
+                        <div class="release-info">
+
+                            <span>
+                                <i class="fa-solid fa-calendar"></i>
+                                Release Date
+                            </span>
+
+                            <strong>TBA</strong>
+
+                        </div>
+
+                        <div class="countdown-display"
+                            data-countdown="">
+
+                            Release date not announced
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 3 -->
+                <article class="upcoming-card"
+                    data-name="Marvel's Wolverine"
+                    data-category="action"
+                    data-date="">
+
+                    <div class="upcoming-card-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=900&q=85"
+                            alt="Action game artwork">
+
+                        <span class="coming-badge">
+                            COMING SOON
+                        </span>
+
+                        <button class="wishlist-btn"
+                            aria-label="Add Marvel's Wolverine to wishlist"
+                            data-wishlist="marvel-wolverine">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="upcoming-card-content">
+
+                        <span class="upcoming-game-category">
+                            ACTION
+                        </span>
+
+                        <h3>Marvel's Wolverine</h3>
+
+                        <p>
+                            Experience an action-packed superhero
+                            adventure.
+                        </p>
+
+                        <div class="release-info">
+
+                            <span>
+                                <i class="fa-solid fa-calendar"></i>
+                                Release Date
+                            </span>
+
+                            <strong>TBA</strong>
+
+                        </div>
+
+                        <div class="countdown-display"
+                            data-countdown="">
+
+                            Release date not announced
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 4 -->
+                <article class="upcoming-card"
+                    data-name="Intergalactic The Heretic Prophet"
+                    data-category="adventure"
+                    data-date="">
+
+                    <div class="upcoming-card-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85"
+                            alt="Space adventure">
+
+                        <span class="coming-badge">
+                            IN DEVELOPMENT
+                        </span>
+
+                        <button class="wishlist-btn"
+                            aria-label="Add Intergalactic to wishlist"
+                            data-wishlist="intergalactic">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="upcoming-card-content">
+
+                        <span class="upcoming-game-category">
+                            ADVENTURE
+                        </span>
+
+                        <h3>Intergalactic: The Heretic Prophet</h3>
+
+                        <p>
+                            Discover a mysterious science-fiction
+                            adventure across the universe.
+                        </p>
+
+                        <div class="release-info">
+
+                            <span>
+                                <i class="fa-solid fa-calendar"></i>
+                                Release Date
+                            </span>
+
+                            <strong>TBA</strong>
+
+                        </div>
+
+                        <div class="countdown-display"
+                            data-countdown="">
+
+                            Release date not announced
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 5 -->
+                <article class="upcoming-card"
+                    data-name="Project Motor Racing"
+                    data-category="racing"
+                    data-date="">
+
+                    <div class="upcoming-card-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85"
+                            alt="Sports car">
+
+                        <span class="coming-badge">
+                            UPCOMING
+                        </span>
+
+                        <button class="wishlist-btn"
+                            aria-label="Add Project Motor Racing to wishlist"
+                            data-wishlist="project-motor-racing">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="upcoming-card-content">
+
+                        <span class="upcoming-game-category">
+                            RACING
+                        </span>
+
+                        <h3>Project Motor Racing</h3>
+
+                        <p>
+                            Get ready for exciting motorsport
+                            experiences and racing challenges.
+                        </p>
+
+                        <div class="release-info">
+
+                            <span>
+                                <i class="fa-solid fa-calendar"></i>
+                                Release Date
+                            </span>
+
+                            <strong>TBA</strong>
+
+                        </div>
+
+                        <div class="countdown-display"
+                            data-countdown="">
+
+                            Release date not announced
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- GAME 6 -->
+                <article class="upcoming-card"
+                    data-name="New Sports Experience"
+                    data-category="sports"
+                    data-date="">
+
+                    <div class="upcoming-card-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=85"
+                            alt="Football stadium">
+
+                        <span class="coming-badge">
+                            COMING SOON
+                        </span>
+
+                        <button class="wishlist-btn"
+                            aria-label="Add New Sports Experience to wishlist"
+                            data-wishlist="new-sports-experience">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="upcoming-card-content">
+
+                        <span class="upcoming-game-category">
+                            SPORTS
+                        </span>
+
+                        <h3>New Sports Experience</h3>
+
+                        <p>
+                            Discover exciting sports gaming
+                            experiences and challenges.
+                        </p>
+
+                        <div class="release-info">
+
+                            <span>
+                                <i class="fa-solid fa-calendar"></i>
+                                Release Date
+                            </span>
+
+                            <strong>TBA</strong>
+
+                        </div>
+
+                        <div class="countdown-display"
+                            data-countdown="">
+
+                            Release date not announced
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+            <div class="upcoming-empty" id="upcomingEmpty">
+
+                <i class="fa-solid fa-gamepad"></i>
+
+                <h3>No Games Found</h3>
+
+                <p>
+                    Try searching with another game name
+                    or selecting a different category.
+                </p>
+
+                <button id="resetUpcoming">
+                    Reset Filters
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WISHLIST SECTION -->
+    <section class="wishlist-section">
+
+        <div class="upcoming-container">
+
+            <div class="wishlist-content">
+
+                <div class="wishlist-icon">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                </div>
+
+                <div>
+
+                    <span class="upcoming-small-label">
+                        YOUR PERSONAL COLLECTION
+                    </span>
+
+                    <h2>
+                        YOUR <span>WISHLIST</span>
+                    </h2>
+
+                    <p>
+                        Save the upcoming games you're excited about.
+                        Your wishlist stays saved in this browser.
+                    </p>
+
+                </div>
+
+                <div class="wishlist-total">
+
+                    <strong id="wishlistCount">0</strong>
+
+                    <span>Saved Games</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="upcoming-footer">
+
+        <div class="upcoming-container">
+
+            <div class="upcoming-footer-content">
+
+                <div class="upcoming-footer-brand">
+
+                    <a href="index.html" class="upcoming-logo">
+
+                        <span>NEXUS</span>
+
+                        <span class="upcoming-logo-highlight">
+                            GAMING
+                        </span>
+
+                    </a>
+
+                    <p>
+                        Your destination for gaming discoveries,
+                        exciting releases and entertainment.
+                    </p>
+
+                </div>
+
+
+                <div class="upcoming-footer-links">
+
+                    <h4>QUICK LINKS</h4>
+
+                    <a href="index.html">Home</a>
+
+                    <a href="games.html">Games</a>
+
+                    <a href="upcoming.html">Upcoming Games</a>
+
+                    <a href="news.html">Gaming News</a>
+
+                </div>
+
+
+                <div class="upcoming-footer-links">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="games.html">Game Library</a>
+
+                    <a href="index.html#featured">Featured Games</a>
+
+                    <a href="news.html">Latest News</a>
+
+                </div>
+
+
+                <div class="upcoming-footer-social">
+
+                    <h4>FOLLOW US</h4>
+
+                    <div class="upcoming-social-icons">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                        <a href="#" aria-label="Discord">
+                            <i class="fa-brands fa-discord"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="upcoming-footer-bottom">
+
+                <p>
+                    © 2026 NEXUS GAMING. All Rights Reserved.
+                </p>
+
+                <p>
+                    POWERED BY GAMERS
+                    <i class="fa-solid fa-heart"></i>
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="apps.js"></script>
+    <script src="upcoming.js"></script>
+
+</body>
+
+</html>
